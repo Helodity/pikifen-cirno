@@ -4,30 +4,107 @@ death_state = dying
 script {
     idling {
         on_enter {
-            set_timer 2
             set_animation idling
+            set_near_reach search
         }
-        on_timer {
+        on_opponent_in_reach {
+            focus trigger
             set_state attacking
         }
     }
-
     attacking {
         on_enter {
+            get_mob_info hR self health_ratio
+
+            if $hR <= 0.5
+                if $last_card != hailstorm
+                    set_state prepping_hailstorm
+                end_if
+            end_if
+
+            set_state prepping_icicle_fall
+        }
+    }
+    prepping_icicle_fall {
+        on_enter {
+            turn_to_target focused_mob
+            get_mob_info oldFocusID focus id
+
+            //Get Target to fly to
+            get_mob_info links self link_ids
+            set_var max_dist 0
+            for_each it curID $links
+                focus_on_id $curID
+                get_focus_var d dist
+                get_random_float rng -200 200
+                calculate d $rng + $d
+                if $d > $max_dist
+                    get_mob_info tX focus x
+                    get_mob_info tY focus y
+                    set_var max_dist $d
+                end_if
+            end_for_each
+
+            move_to_absolute $tX $tY
+            focus_on_id $oldFocusID
+        }
+        on_reach_destination {
+            set_state icicle_fall
+        }
+    }
+    icicle_fall {
+        on_enter {
+            stop
+            set_var card_spawned false
             set_animation attacking
-            spawn icicle_fall
-            set_timer 15
+        }
+        on_frame_signal {
+            if $card_spawned = false
+                stop
+                spawn icicle_fall
+                set_timer 6
+                set_var card_spawned true
+            end_if
         }
         on_timer {
             set_state idling
         }
         on_leave {
-            run_next_action_as link
-            delete
+            send_message_to_links spellcard_kill
+            set_var last_card icicle_fall
         }
-
     }
 
+    prepping_hailstorm {
+        on_enter {
+            move_to_target home
+        }
+        on_reach_destination {
+            set_state hailstorm
+        }
+    }
+    hailstorm {
+        on_enter {
+            stop
+            set_var card_spawned false
+            set_animation attacking
+        }
+        on_frame_signal {
+            if $card_spawned = false
+                stop
+                spawn hailstorm
+                set_timer 6
+                set_var card_spawned true
+            end_if
+        }
+        on_timer {
+            set_state idling
+        }
+        on_leave {
+            send_message_to_links spellcard_kill
+            set_var last_card hailstorm
+        }
+    }
     dying {
         on_enter {
             start_dying

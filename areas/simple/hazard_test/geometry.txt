@@ -3,14 +3,14 @@ vertexes{
 	v=384.0000 -384.0000
 	v=384.0000 384.0000
 	v=-384.0000 384.0000
-	v=-448.0000 -448.0000
+	v=-1024.0000 -448.0000
 	v=448.0000 -448.0000
 	v=448.0000 448.0000
-	v=-448.0000 448.0000
-	v=-512.0000 -512.0000
+	v=-1024.0000 448.0000
+	v=-1088.0000 -512.0000
 	v=512.0000 -512.0000
 	v=512.0000 512.0000
-	v=-512.0000 512.0000
+	v=-1088.0000 512.0000
 	v=-96.0000 384.0000
 	v=-96.0000 288.0000
 	v=-64.0000 288.0000
@@ -19,6 +19,10 @@ vertexes{
 	v=64.0000 288.0000
 	v=96.0000 288.0000
 	v=96.0000 384.0000
+	v=-416.0000 -384.0000
+	v=-416.0000 384.0000
+	v=-992.0000 384.0000
+	v=-992.0000 -384.0000
 }
 edges{
 	e{
@@ -109,6 +113,22 @@ edges{
 		s=4 3
 		v=18 19
 	}
+	e{
+		s=1 5
+		v=23 20
+	}
+	e{
+		s=1 5
+		v=20 21
+	}
+	e{
+		s=1 5
+		v=21 22
+	}
+	e{
+		s=1 5
+		v=22 23
+	}
 }
 sectors{
 	s{
@@ -132,6 +152,10 @@ sectors{
 		z=0.0000
 		texture=textures/grass_dark
 	}
+	s{
+		z=0.0000
+		texture=textures/grass_dark
+	}
 }
 mobs{
 	leader{
@@ -141,26 +165,14 @@ mobs{
 	}
 	enemy{
 		type=cirno_enemy
-		p=0.0000 -160.0000
-		angle=1.5583
+		p=0.0000 -64.0000
+		angle=1.5708
 		vars=boss=true
 	}
 	ship{
 		type=hocotate_ship
 		p=320.0000 288.0000
 		angle=-2.5695
-	}
-	tool{
-		type=bomb_rock
-		p=0.0000 320.0000
-	}
-	tool{
-		type=bomb_rock
-		p=-32.0000 320.0000
-	}
-	tool{
-		type=bomb_rock
-		p=32.0000 320.0000
 	}
 	pikmin{
 		type=red_pikmin
@@ -174,7 +186,385 @@ mobs{
 		type=red_pikmin
 		p=-32.0000 288.0000
 	}
+	custom{
+		type=projectile_spawner
+		p=-704.0000 0.0000
+		angle=1.5708
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 256.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 256.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 256.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 368.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 368.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 368.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 336.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 336.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 336.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 296.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 296.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 296.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 264.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 264.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 264.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 376.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 376.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 376.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 344.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 344.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 344.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 292.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 292.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 292.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 260.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 260.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 260.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 372.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 372.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 372.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 340.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 340.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 340.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 300.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 300.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 300.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 268.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 268.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 268.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 380.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 380.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 380.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 348.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 348.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 348.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 258.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 258.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 258.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 226.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 226.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 226.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 338.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 338.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 338.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 306.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 306.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 306.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 266.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 266.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 266.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 234.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 234.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 234.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 346.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 346.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 346.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 314.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 314.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 314.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 262.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 262.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 262.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 230.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 230.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 230.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 342.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 342.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 342.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 310.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 310.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 310.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 270.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 270.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 270.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 238.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 238.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 238.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 350.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 350.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 350.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=0.0000 318.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=32.0000 318.0000
+	}
+	pikmin{
+		type=red_pikmin
+		p=-32.0000 318.0000
+	}
 }
 path_stops
+decals
 tree_shadows
 regions

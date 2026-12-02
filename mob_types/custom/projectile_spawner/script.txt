@@ -2,7 +2,7 @@ first_state = idling
 
 init {
     set_var spawn_rate 0.3
-    set_var turn_amt 0
+    set_var turn_amt 15
 }
 
 script {

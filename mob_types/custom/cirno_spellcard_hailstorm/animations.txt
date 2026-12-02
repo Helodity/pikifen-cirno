@@ -1,0 +1,15 @@
+name=Fire geyser animations
+description=Animations for the fire geyser.
+maker=Espyo
+version=1.0.0
+engine_version=1.2.0
+animations{
+	idling{
+		loop_frame=-1
+		frames
+	}
+}
+sprites
+body_parts{
+	hit
+}

@@ -1,0 +1,15 @@
+first_state = idling
+
+script {
+    idling {
+        on_tick {
+            get_misc_info leaderID player_1_leader_id
+            focus_on_id $leaderID
+            get_mob_info mX self x
+            get_mob_info mY self y
+            get_mob_info tX focus x
+            get_mob_info tY focus y
+            get_distance dist $mX $mY $tX $tY
+        }
+    }
+}
