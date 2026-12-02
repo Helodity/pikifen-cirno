@@ -2,13 +2,13 @@ first_state = idling
 
 init {
     set_var turn_amount 0
-    set_var homing_delay 1
+    set_var turn_delay 0.5
 }
 
 global {
     on_tick {
         get_misc_info t delta_t
-        calculate homing_delay homing_delay - $t
+        calculate turn_delay $turn_delay - $t
     }
     on_touch_wall {
         delete
@@ -18,7 +18,7 @@ global {
 script {
     idling {
         on_enter {
-            set_timer $homing_delay
+            set_timer $turn_delay
             set_animation idling
             move_to_relative 1000 0
         }

@@ -3,7 +3,7 @@ description = The Strongest Fairy.
 
 can_hunt = player; enemy
 can_walk_on_others = true
-custom_category_name = Enemy, small and peaceful
+custom_category_name = Enemy, small and aggressive
 height = 32
 max_carriers = 2
 max_health = 8000
@@ -23,7 +23,7 @@ territory_radius = 400
 weight = 1
 
 reaches {
-    search = 300 360
+    search = 200 360
     chase = 500 360
     attack = 500 5
     icicle_fall_start = 250 360
@@ -39,6 +39,13 @@ spawns {
     }
     hailstorm {
         object = cirno_spellcard_hailstorm
+        relative = true
+        coordinates = 0 0 0
+        angle = 0
+        link_object_to_spawn = true
+    }
+    homing {
+        object = cirno_spellcard_homing
         relative = true
         coordinates = 0 0 0
         angle = 0

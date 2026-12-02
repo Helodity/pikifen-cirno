@@ -91,6 +91,7 @@ script {
                         run_next_action_as focus
                         remove_status cirno_projectile_speed_3
                     end_if
+                    run_next_action_as focus
                     receive_status cirno_projectile_speed_1
                     set_focus_var icicle_fall_setup done
                 end_if

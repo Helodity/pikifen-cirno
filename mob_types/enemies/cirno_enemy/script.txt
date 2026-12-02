@@ -21,7 +21,9 @@ script {
                     set_state prepping_hailstorm
                 end_if
             end_if
-
+            if $last_card != homing
+                set_state prepping_homing
+            end_if
             set_state prepping_icicle_fall
         }
     }
@@ -77,21 +79,26 @@ script {
 
     prepping_hailstorm {
         on_enter {
+            set_timer 0
             move_to_target home
+            turn_to_target focused_mob
         }
         on_reach_destination {
+            set_timer 2
+        }
+        on_timer {
             set_state hailstorm
         }
     }
     hailstorm {
         on_enter {
             stop
+            turn_to_target focused_mob
             set_var card_spawned false
             set_animation attacking
         }
         on_frame_signal {
             if $card_spawned = false
-                stop
                 spawn hailstorm
                 set_timer 6
                 set_var card_spawned true
@@ -103,6 +110,55 @@ script {
         on_leave {
             send_message_to_links spellcard_kill
             set_var last_card hailstorm
+        }
+    }
+    prepping_homing {
+        on_enter {
+            turn_to_target focused_mob
+            get_mob_info oldFocusID focus id
+
+            //Get Target to fly to
+            get_mob_info links self link_ids
+            set_var max_dist 0
+            for_each it curID $links
+                focus_on_id $curID
+                get_focus_var d dist
+                get_random_float rng -200 200
+                calculate d $rng + $d
+                if $d > $max_dist
+                    get_mob_info tX focus x
+                    get_mob_info tY focus y
+                    set_var max_dist $d
+                end_if
+            end_for_each
+
+            move_to_absolute $tX $tY
+            focus_on_id $oldFocusID
+        }
+        on_reach_destination {
+            set_state homing
+        }
+    }
+    homing {
+        on_enter {
+            stop
+            turn_to_target focused_mob
+            set_var card_spawned false
+            set_animation attacking
+        }
+        on_frame_signal {
+            if $card_spawned = false
+                spawn homing
+                set_timer 6.55
+                set_var card_spawned true
+            end_if
+        }
+        on_timer {
+            set_state idling
+        }
+        on_leave {
+            send_message_to_links spellcard_kill
+            set_var last_card homing
         }
     }
     dying {

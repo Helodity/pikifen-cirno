@@ -1,5 +1,5 @@
 name = Cirno Projectile
-description = Debug item for testing cirno status effect
+description = A single of Cirno's icicles. Quite dangerous!
 
 appears_in_area_editor = false
 can_hurt = player; fragile

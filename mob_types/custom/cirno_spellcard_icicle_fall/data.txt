@@ -1,6 +1,7 @@
 name = Cirno Spellcard (Icicle Fall)
 description = Cirno's Attack where she goes to the top of the screen and shoots out waves
 
+appears_in_area_editor = false
 can_hurt = player; fragile
 custom_category_name = Obstacle, dangerous
 height = 64

@@ -1,6 +1,6 @@
-name = Cirno Projectile Spawner (8 Dir)
-description = Debug item for testing cirno status effect
+name = Cirno Spellcard (Homing)
 
+appears_in_area_editor = false
 can_hurt = player; fragile
 custom_category_name = Obstacle, dangerous
 height = 64
@@ -14,6 +14,7 @@ radius = 12
 target_type = explodable
 inactive_logic = all_logic
 can_free_move = true
+casts_shadow = false
 
 
 area_editor_properties {
@@ -33,60 +34,60 @@ area_editor_properties {
 
 spawns {
     projectile_1 {
-        object = cirno_projectile
+        object = cirno_projectile_homing
         relative = true
         coordinates = 0 0 0
         angle = 0
-        vars = turn_amount = 4; randomize_turn_rate = true;
+        vars = turn_amount = 4; randomize_turn_rate = true; homing_setup = true; turn_delay = 1;
     }
     projectile_2 {
-        object = cirno_projectile
+        object = cirno_projectile_homing
         relative = true
         coordinates = 0 0 0
         angle = 45
-        vars = turn_amount = 4; randomize_turn_rate = true;
+        vars = turn_amount = 4; randomize_turn_rate = true; homing_setup = true; turn_delay = 1;
     }
     projectile_3 {
-        object = cirno_projectile
+        object = cirno_projectile_homing
         relative = true
         coordinates = 0 0 0
         angle = 90
-        vars = turn_amount = 4; randomize_turn_rate = true;
+        vars = turn_amount = 4; randomize_turn_rate = true; homing_setup = true; turn_delay = 1;
     }
     projectile_4 {
-        object = cirno_projectile
+        object = cirno_projectile_homing
         relative = true
         coordinates = 0 0 0
         angle = 135
-        vars = turn_amount = 4; randomize_turn_rate = true;
+        vars = turn_amount = 4; randomize_turn_rate = true; homing_setup = true; turn_delay = 1;
     }
     projectile_5 {
-        object = cirno_projectile
+        object = cirno_projectile_homing
         relative = true
         coordinates = 0 0 0
         angle = 180
-        vars = turn_amount = 4; randomize_turn_rate = true;
+        vars = turn_amount = 4; randomize_turn_rate = true; homing_setup = true; turn_delay = 1;
     }
     projectile_6 {
-        object = cirno_projectile
+        object = cirno_projectile_homing
         relative = true
         coordinates = 0 0 0
         angle = 225
-        vars = turn_amount = 4; randomize_turn_rate = true;
+        vars = turn_amount = 4; randomize_turn_rate = true; homing_setup = true; turn_delay = 1;
     }
     projectile_7 {
-        object = cirno_projectile
+        object = cirno_projectile_homing
         relative = true
         coordinates = 0 0 0
         angle = 270
-        vars = turn_amount = 4; randomize_turn_rate = true;
+        vars = turn_amount = 4; randomize_turn_rate = true; homing_setup = true; turn_delay = 1;
     }
     projectile_8 {
-        object = cirno_projectile
+        object = cirno_projectile_homing
         relative = true
         coordinates = 0 0 0
         angle = 315
-        vars = turn_amount = 4; randomize_turn_rate = true;
+        vars = turn_amount = 4; randomize_turn_rate = true; homing_setup = true; turn_delay = 1;
     }
 }
 

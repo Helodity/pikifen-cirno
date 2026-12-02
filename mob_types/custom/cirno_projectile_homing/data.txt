@@ -1,14 +1,14 @@
 name = Cirno Projectile (Homing)
-description = Debug item for testing cirno status effect
+description = This icicle chases you down after a few moments. Look out!
 
 appears_in_area_editor = false
 can_hurt = player; fragile
 custom_category_name = Obstacle, dangerous
 height = 64
 max_health = 150
-move_speed = 300
-acceleration = 75
-rotation_speed = 190
+move_speed = 130
+acceleration = 2000
+rotation_speed = 5000
 pushable = false
 pushes = false
 radius = 12
@@ -19,4 +19,4 @@ inactive_logic = all_logic
 
 maker = Helodity
 version = 1.0.0
-engine_version = 1.0.0
+engine_version = 1.2.0

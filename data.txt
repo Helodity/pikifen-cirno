@@ -1,9 +1,9 @@
 name=Cirno
-description=Its cirno
+description=The Strongest Fairy.
 maker=Helodity, Neo
 version=1.0.0
 engine_version=1.2.0
-tags=
+tags=Leader; Boss; Enemy; Music
 dependencies=
 conflicts=
-notes=
+notes=Enemy version requires content from 1.2! Will not work well without it!

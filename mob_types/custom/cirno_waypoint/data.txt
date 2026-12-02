@@ -1,6 +1,7 @@
 name = Cirno Waypoint
-description = Dummy object for area-making purposes.
+description = Dummy object for telling Cirno where she can move to.
 
+appears_in_area_editor = false
 radius = 8
 height = 1
 area_editor_recommend_links_to = true
