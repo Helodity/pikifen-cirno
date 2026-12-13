@@ -1,0 +1,46 @@
+Thank you for downloading my pack!
+
+If you're just looking to play Pikifen with some new content, stop reading and go play!
+
+
+If you'd like to upload your own content that uses this pack, I ask that you respect a few conditions:
+
+(c) Helodity, 2026
+
+1) Substantial Modifications
+
+	1.1 You may freely use this pack as a dependency, reference, inspiration, etc. for your own packs without attribution (though it would be cool).
+
+	1.2 You may freely upload packs that substantially modifies content found within this pack provided you give attribution within the notes field of a pack.
+
+	1.3 You may freely relicense derivatives that fall under sections 1.1 or 1.2.
+
+
+2) Minor Modifications
+
+	2.1 You may not reupload unmodified or minimally modified content found within this pack. This includes but is not limited to 1) porting content to a newer version of Pikifen or 2) Combining content found in this pack with another pack.
+
+	2.2 You may disregard section 2.1 if I am considered unreachable for any reason. You must make a good-faith attempt to contact me and provide a month for a response before considering me to be unreachable.
+
+	2.3 Derivatives made under section 2.2 must include a copy of this license and attribution.
+
+
+3) Other Uses
+
+	3.1 You must obtain direct permission from me in writing if you would like to use the content found in within this pack in any manner not specified within this file. This includes but is not limited to: 1) uploading unmodified or minimally modified content within another pack or 2) using content within this pack for something that is unrelated to Pikifen.
+
+
+4) LLM Usage
+
+	4.1 Do not use this pack with an LLM. This includes but is not limited to 1) Using content within this pack to train an LLM, 2) modifying any portion of this content with an LLM, 3) using any content within this pack as input for an LLM, or 4) uploading content found within this pack alongside other content created, influenced, or modified by an LLM.
+
+	4.2 You forfeit the rights granted to you in sections 1 and 2 if you violate section 4.1.
+
+	4.3 Do not ask me for permission to use an LLM with this pack, you will not receive it.
+
+
+5) External Assets
+	Not all assets in this pack are created by me. They are exempt from this license.
+
+
+6) You may contact me via the Pikifen Discord Server (@helodity) for any requests, concerns, or inquiries regarding these conditions.

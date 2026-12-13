@@ -1,7 +1,7 @@
 name=Cirno
 description=The Strongest Fairy.
 maker=Helodity, Neo
-version=1.0.0
+version=1.0.1
 engine_version=1.2.0
 tags=Leader; Boss; Enemy; Music
 dependencies=
