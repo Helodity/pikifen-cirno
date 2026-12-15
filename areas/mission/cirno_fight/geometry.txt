@@ -425,6 +425,5 @@ mobs{
 	}
 }
 path_stops
-decals
 tree_shadows
 regions
