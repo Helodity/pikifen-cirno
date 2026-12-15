@@ -1,7 +1,9 @@
-name=VS Cirno
+name=Versus Cirno
+maker=Helodity
+version=1.0.0
 engine_version=1.2.0
-subtitle
-difficulty=0
+subtitle=Resolve the Incident
+difficulty=3
 bg_angle=0.0000
 bg_bmp
 bg_color=0 0 0
