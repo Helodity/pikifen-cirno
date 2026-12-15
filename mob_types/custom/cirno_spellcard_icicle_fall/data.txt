@@ -30,7 +30,7 @@ spawns {
     projectile_l1 {
         object = cirno_projectile
         relative = true
-        coordinates = 0 -25 0
+        coordinates = 0 -35 0
         angle = -85
         link_object_to_spawn = true
         vars = turn_once = true; turn_delay = 1.5; icicle_fall_setup = true; icicle_fall_speed = 1;
@@ -38,7 +38,7 @@ spawns {
     projectile_l2 {
         object = cirno_projectile
         relative = true
-        coordinates = 0 -25 0
+        coordinates = 0 -35 0
         angle = -85
         link_object_to_spawn = true
         vars = turn_once = true; turn_delay = 1.5; icicle_fall_setup = true; icicle_fall_speed = 2;
@@ -46,7 +46,7 @@ spawns {
     projectile_l3 {
         object = cirno_projectile
         relative = true
-        coordinates = 0 -25 0
+        coordinates = 0 -35 0
         angle = -85
         link_object_to_spawn = true
         vars = turn_once = true; turn_delay = 1.5; icicle_fall_setup = true; icicle_fall_speed = 3;
@@ -55,7 +55,7 @@ spawns {
     projectile_r1 {
         object = cirno_projectile
         relative = true
-        coordinates = 0 25 0
+        coordinates = 0 35 0
         angle = 85
         link_object_to_spawn = true
         vars = turn_once = true; turn_delay = 1.5; icicle_fall_setup = true; icicle_fall_speed = 1; icicle_fall_invert_turn = true;
@@ -63,7 +63,7 @@ spawns {
     projectile_r2 {
         object = cirno_projectile
         relative = true
-        coordinates = 0 25 0
+        coordinates = 0 35 0
         angle = 85
         link_object_to_spawn = true
         vars = turn_once = true; turn_delay = 1.5; icicle_fall_setup = true; icicle_fall_speed = 2; icicle_fall_invert_turn = true;
@@ -71,7 +71,7 @@ spawns {
     projectile_r3 {
         object = cirno_projectile
         relative = true
-        coordinates = 0 25 0
+        coordinates = 0 35 0
         angle = 85
         link_object_to_spawn = true
         vars = turn_once = true; turn_delay = 1.5; icicle_fall_setup = true; icicle_fall_speed = 3; icicle_fall_invert_turn = true;
@@ -80,5 +80,5 @@ spawns {
 
 
 maker = Helodity
-version = 1.0.0
+version = 1.1.0
 engine_version = 1.2.0

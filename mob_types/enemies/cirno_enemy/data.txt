@@ -147,7 +147,6 @@ children {
 }
 
 vulnerabilities {
-    explosion = 25
     ice_pikmin = 0
     ice = 0
 }

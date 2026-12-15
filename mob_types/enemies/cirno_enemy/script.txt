@@ -9,26 +9,42 @@ script {
         }
         on_opponent_in_reach {
             focus trigger
-            set_state attacking
+            set_state choosing_attack
         }
     }
-    attacking {
+    choosing_attack {
         on_enter {
+            set_timer 2
+        }
+        on_timer {
             get_mob_info hR self health_ratio
+
+            get_random_int cardNum 1 3
 
             if $hR <= 0.5
                 if $last_card != hailstorm
+                    set_var last_card hailstorm
                     set_state prepping_hailstorm
                 end_if
             end_if
-            if $last_card != homing
+
+            get_random_int cardNum 1 2
+            if $cardNum = 1
+                set_var last_card homing
                 set_state prepping_homing
             end_if
+            if $cardNum = 2
+                set_var last_card icicle_fall
+                set_state prepping_icicle_fall
+            end_if
+
+            //Backup spellcard
             set_state prepping_icicle_fall
         }
     }
     prepping_icicle_fall {
         on_enter {
+            set_animation moving
             turn_to_target focused_mob
             get_mob_info oldFocusID focus id
 
@@ -57,6 +73,7 @@ script {
     icicle_fall {
         on_enter {
             stop
+            set_animation idling
             set_var card_spawned false
             set_animation attacking
         }
@@ -73,12 +90,12 @@ script {
         }
         on_leave {
             send_message_to_links spellcard_kill
-            set_var last_card icicle_fall
         }
     }
 
     prepping_hailstorm {
         on_enter {
+            set_animation moving
             set_timer 0
             move_to_target home
             turn_to_target focused_mob
@@ -93,6 +110,7 @@ script {
     hailstorm {
         on_enter {
             stop
+            set_animation idling
             turn_to_target focused_mob
             set_var card_spawned false
             set_animation attacking
@@ -109,11 +127,11 @@ script {
         }
         on_leave {
             send_message_to_links spellcard_kill
-            set_var last_card hailstorm
         }
     }
     prepping_homing {
         on_enter {
+            set_animation moving
             turn_to_target focused_mob
             get_mob_info oldFocusID focus id
 
@@ -142,6 +160,7 @@ script {
     homing {
         on_enter {
             stop
+            set_animation idling
             turn_to_target focused_mob
             set_var card_spawned false
             set_animation attacking
@@ -158,7 +177,6 @@ script {
         }
         on_leave {
             send_message_to_links spellcard_kill
-            set_var last_card homing
         }
     }
     dying {
